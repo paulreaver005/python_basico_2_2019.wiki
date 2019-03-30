@@ -20,6 +20,7 @@ Las sentencias no necesitan ; para terminarlas
 definir un numero entero, no es necesario predefinir su tipo, se puede asignar a una variable con solo nombrar la variable 
 
 las variables deben ser definidas, de lo contrario da error de variable no definida
+caracter de escape "\" es un truco para forzar la interpretacion del texto diciendo, los caracteres interpretados deben ser forzados a interpretarse como texto
 
 
 
