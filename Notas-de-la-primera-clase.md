@@ -9,4 +9,4 @@ print () nos permite mostrar mensajes en pantalla, no es recomendable usarla par
 simbolo de # nos permite escribir cualquier cosa 
 ''' triple comilla permite hacer comentarios en bloque
 
-para ejecutar una linea de codigo en especifico, se selecciona la linea a ejecutar con el clic derecho y Execute selection in console
+para ejecutar una linea de codigo en específico, se selecciona la linea a ejecutar con el clic derecho y Execute selection in console. 
