@@ -22,8 +22,8 @@ definir un numero entero, no es necesario predefinir su tipo, se puede asignar a
 las variables deben ser definidas, de lo contrario da error de variable no definida
 caracter de escape "\" es un truco para forzar la interpretacion del texto diciendo, los caracteres interpretados deben ser forzados a interpretarse como texto
 
-
-
+las variables se interpretan y se le asigna el tipo dinamicamente
+type(variable): pregunta al sistema de que tipo es la variable al momento de ejecucion retorna el tipo de variable ejemplo <class 'int'> 
 
 
 
