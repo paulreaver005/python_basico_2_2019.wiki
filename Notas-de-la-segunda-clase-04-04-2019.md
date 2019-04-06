@@ -1,3 +1,8 @@
+--------------
+Notas de clase
+--------------
+
+
 3 reasons to learn python
 
 django investigar de que se trata
@@ -6,4 +11,6 @@ Flask
 SQL Alchemy
 
 https://es.wikipedia.org/wiki/Django_(framework)
+
+Python dynamic type =  https://www.geeksforgeeks.org/why-python-is-called-dynamically-typed/
 
