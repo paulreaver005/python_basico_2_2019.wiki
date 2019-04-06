@@ -22,5 +22,7 @@ identificadores de variables:
 * sin palabras claves
 * sensible mayusculas y minusculas
 
+asignacion de valores a variables, con el operador de asignamiento "="
+del x para borrar la variable
 
 
