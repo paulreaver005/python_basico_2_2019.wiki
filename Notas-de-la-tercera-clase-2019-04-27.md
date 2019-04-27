@@ -11,3 +11,12 @@ una lista es una coleccion de referencias no una coleccion de datos
 ***investigar sobre la propiedad de la mutacion
 
 las variables en python se trabajan por espacio en memoria id(variable) imprime el valor del campo de memoria de la variable
+
+tupla('a', 1, 2, none) una vez cuando la tupla está creada no se puede modificar su contenido, se le puede consultar a los elementos individualmente, las listas y las tuplas comparten el mismo comportamiento de slicing 
+para unir dos tuplas se puede utilizar el signo de suma
+t = tuple(['mango','uvas','pera','manzana']) si se declara 
+error de declaracion de tupla: t1 = ('mango') interpreta que lo que está dentro de los parentesis es un str, t1 = ('mango',) le da sintaxis de tupla y entonces considera la variable como una tupla. adicionalmente si una tupla es de un solo elemento se puede declarar t3 = tuple (['mango'])
+el tipo de dato tupla no tiene definido el metodo de append
+
+
+
