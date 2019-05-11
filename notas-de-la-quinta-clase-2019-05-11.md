@@ -9,3 +9,6 @@ a = First() -- crea un objeto de tipo de dato First
 
  def __init__(self): -- este metodo es el constructor de clase, se llama solo automaticamente cuando se construye el objeto y luego ejecuta la logica definida en la clase
 
+el metodo self se pone por convencion por que son metodos de la misma clase
+
+
