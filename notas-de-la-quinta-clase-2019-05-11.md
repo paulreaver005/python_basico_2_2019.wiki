@@ -19,3 +19,20 @@ se declara la variable en el init
 
 if __name__ == "_main_": -- permite ejecutar el script solo si es invocada directamente 
 
+
+
+def _repr_(self):
+#retorna el nombre de la clase
+return self.__class__.__name__
+
+def__str__(self):
+#retorna el nombre de la clase
+return self.__class_.__name__
+
+herencia se hace de esta manera
+class lemma(misc) -- en este caso hereda la clase misc
+
+__add__ permite redifinir la suma de los objetos
+super().__init__ esta es la llamada de atributo de la clase padre
+
+
