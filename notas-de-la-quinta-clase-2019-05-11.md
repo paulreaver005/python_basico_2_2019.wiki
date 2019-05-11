@@ -11,4 +11,11 @@ a = First() -- crea un objeto de tipo de dato First
 
 el metodo self se pone por convencion por que son metodos de la misma clase
 
+print("hola soy un {} "
+      "tengo {} años".format(perro.especie, perro.edad)) 
+con las llaves puedo dar formato a la cadena de texto utilizando la funcion de format
+
+se declara la variable en el init 
+
+if __name__ == "_main_": -- permite ejecutar el script solo si es invocada directamente 
 
