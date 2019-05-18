@@ -57,6 +57,9 @@ se crea una variable con el contenido del archivo
 para escribir varias lineas f.writelines(['primera\n', 'segunda\n']
 para leer todas la lineas al mismo tiempo f.readlines()
 
+clinica.agregarPaciente(**juanito) su se agregan los ** descomponen todo el diccionario y aplica los parametros para agregarlos
+
+
 
 
 
