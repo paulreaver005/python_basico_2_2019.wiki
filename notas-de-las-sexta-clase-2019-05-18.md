@@ -50,6 +50,15 @@ with open('data.txt', 'w')as f
 f.write('Hello\n')
 
 
+* Lectura
+with open('data.txt', 'r') as f
+text = f.read()
+se crea una variable con el contenido del archivo
+para escribir varias lineas f.writelines(['primera\n', 'segunda\n']
+para leer todas la lineas al mismo tiempo f.readlines()
+
+
+
 
 
 
