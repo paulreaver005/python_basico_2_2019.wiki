@@ -12,7 +12,7 @@ clases:
 
 funciones:
 * -lambdas
-* -modulos
+
 
 archivos:
 * -txt
@@ -21,3 +21,10 @@ archivos:
 https://docs.python.org/2/library/pickle.html
 
 expresiones regulares
+
+Modulos:
+para utilizar codigo de otros archivos mientras se encuentren en el mismo directorio se utiliza la palabra reservada 
+from and import
+
+
+
