@@ -1,4 +1,4 @@
-recapitulacion
+recapitulación
 
 datos :
 * -listas
@@ -11,8 +11,8 @@ clases:
 * -poliformismo
 
 funciones:
-* 1. -lambdas
-* 1. -modulos
+* -lambdas
+* -modulos
 
 archivos:
 * -txt
