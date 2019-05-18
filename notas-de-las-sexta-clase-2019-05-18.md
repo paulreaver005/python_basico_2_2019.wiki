@@ -38,6 +38,16 @@ contenido = archivo.read()
 archivo.close()
 contenido
 
+* Escritura 
+sea abre el archivo para escritura con el modo 'w' (write)
+archivo = open('texto.txt,'w')
+archivo.write('primera linea\n')
+se cierra el archivo
+archivo.close()
+
+se recomienda usar el contexto with para administrar los archivos de mejor manera, el contexto para el metodo open permite gestionar la apertura y el cierra automaticamente para evitar especificarlo explicitamente
+with open('data.txt', 'w')as f
+f.write('Hello\n')
 
 
 
